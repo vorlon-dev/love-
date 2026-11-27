@@ -1,5 +1,6 @@
 /* ============ MURALX — Creative Mode (neo-brutalist) ============ */
 :root {
+  color-scheme: light;
   --cream: #EFE9D9;
   --cream-2: #E4DCC4;
   --ink: #0F0F0F;
@@ -17,7 +18,7 @@
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; background: var(--cream); }
 
 body {
   background: var(--cream);
