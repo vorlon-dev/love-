@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muralx — Creative Software Studio</title>
+  <meta name="description" content="Muralx is a creative software studio building immersive music & web experiences. Founded by Pratam & Mithun MK." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='%2305060a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Arial' font-weight='bold' text-anchor='middle' fill='url(%23g)'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">muralx<span class="logo-dot">.</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-github-mobile"><a href="https://github.com/vorlon-dev/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">GitHub ↗</a></li>
+      </ul>
+      <a href="https://github.com/vorlon-dev/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm nav-github">GitHub ↗</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="hero-badge reveal"><span class="pulse"></span>creative software studio</p>
+        <h1 class="hero-title reveal">We craft <span class="grad">immersive</span><br />digital experiences.</h1>
+        <p class="hero-typed mono reveal">$&nbsp;<span id="typed"></span><span class="caret"></span></p>
+        <p class="hero-sub reveal">Muralx is an independent studio building music apps, web platforms &amp; open-source tools — designed and engineered by <strong>Pratam</strong> &amp; <strong>Mithun MK</strong>.</p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat"><span class="stat-num mono" data-count="2">0</span><span class="stat-label">Developers</span></div>
+          <div class="stat"><span class="stat-num mono" data-count="3" data-suffix="+">0</span><span class="stat-label">Projects Shipped</span></div>
+          <div class="stat"><span class="stat-num mono" data-count="26" data-suffix="+">0</span><span class="stat-label">GitHub Stars</span></div>
+          <div class="stat"><span class="stat-num mono" data-count="100" data-suffix="%">0</span><span class="stat-label">Open Source</span></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker mono">// about us</p>
+          <h2 class="section-title">A two-person studio,<br /><span class="grad">obsessed with craft.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>Muralx started with a simple idea: software should feel <strong>calm</strong>. No clutter, no noise — just experiences that work beautifully and get out of your way.</p>
+            <p>From our flagship music player <strong>Zen Music</strong> to the Muralx web platform, everything we ship is fast, minimal and built in the open.</p>
+            <div class="chips">
+              <span class="chip">Flutter</span><span class="chip">Kotlin</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">Go</span><span class="chip">Python</span>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="glass-card reveal">
+              <span class="card-icon">📱</span>
+              <h4>App Development</h4>
+              <p>Cross-platform Android apps built with Flutter &amp; native Kotlin.</p>
+            </div>
+            <div class="glass-card reveal">
+              <span class="card-icon">🌐</span>
+              <h4>Web Platforms</h4>
+              <p>Modern, responsive web experiences — like muralx.online.</p>
+            </div>
+            <div class="glass-card reveal">
+              <span class="card-icon">⚡</span>
+              <h4>Open Source</h4>
+              <p>Tools &amp; experiments shared freely with the community.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker mono">// selected work</p>
+          <h2 class="section-title">Things we've <span class="grad">built.</span></h2>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card featured reveal">
+            <div class="project-top">
+              <span class="project-icon">🎵</span>
+              <span class="tag-featured mono">flagship</span>
+            </div>
+            <h3>Zen Music</h3>
+            <p>A modern Android music player — multi-source streaming, synced lyrics, Listen Together sessions, offline downloads &amp; song recognition. Built with Flutter.</p>
+            <div class="tags"><span>Flutter</span><span>Dart</span><span>Android</span><span>★ 26</span></div>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://github.com/vorlon-dev/Zen-music" target="_blank" rel="noopener">View on GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon">🎹</span>
+            </div>
+            <h3>ZenMusic <span class="mono edition">kotlin edition</span></h3>
+            <p>The native Kotlin build of Zen Music — a lightweight, performance-focused Android music player.</p>
+            <div class="tags"><span>Kotlin</span><span>Android</span><span>Open Source</span></div>
+            <div class="project-links">
+              <a class="btn btn-ghost btn-sm" href="https://github.com/vorlon-dev/zenmusic" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon">🛰️</span>
+            </div>
+            <h3>Muralx.online <span class="mono edition">live</span></h3>
+            <p>Our home on the web — the official Muralx platform and everything we're building next.</p>
+            <div class="tags"><span>Web</span><span>TypeScript</span><span>Platform</span></div>
+            <div class="project-links">
+              <a class="btn btn-ghost btn-sm" href="https://www.muralx.online/" target="_blank" rel="noopener">Visit site ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker mono">// the developers</p>
+          <h2 class="section-title">Built by <span class="grad">two people.</span></h2>
+        </div>
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <img class="avatar" src="https://github.com/vorlon-dev.png" alt="Pratam avatar" loading="lazy" />
+            <h3>Pratam</h3>
+            <p class="role mono">co-founder · full-stack &amp; mobile</p>
+            <p>Building Zen Music and the Muralx ecosystem — from Flutter apps to backend services.</p>
+            <a href="https://github.com/vorlon-dev/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">@vorlon-dev ↗</a>
+          </article>
+          <article class="team-card reveal">
+            <img class="avatar" src="https://github.com/mithunmk20.png" alt="Mithun MK avatar" loading="lazy" />
+            <h3>Mithun MK</h3>
+            <p class="role mono">co-founder · developer</p>
+            <p>Developer crafting clean, modern experiences across the Muralx product line.</p>
+            <a href="https://github.com/mithunmk20" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">@mithunmk20 ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="kicker mono">// contact</p>
+        <h2 class="section-title">Let's build something<br /><span class="grad">extraordinary.</span></h2>
+        <p class="contact-sub">Have an idea, a collaboration, or just want to say hi? Reach us anywhere below.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:hello@muralx.online">✉ &nbsp;hello@muralx.online</a>
+          <a class="btn btn-ghost" href="https://www.muralx.online/" target="_blank" rel="noopener">🌐 &nbsp;muralx.online</a>
+          <a class="btn btn-ghost" href="https://github.com/vorlon-dev/" target="_blank" rel="noopener">GitHub — Pratam ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/mithunmk20" target="_blank" rel="noopener">GitHub — Mithun ↗</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">muralx<span class="logo-dot">.</span></a>
+      <p>© <span id="year"></span> Muralx — designed &amp; built by <strong>Pratam</strong> &amp; <strong>Mithun MK</strong></p>
+      <div class="footer-links">
+        <a href="https://github.com/vorlon-dev/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.muralx.online/" target="_blank" rel="noopener">Website</a>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
